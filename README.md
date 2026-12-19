@@ -2,7 +2,7 @@
 
 ![wireverdict demo](examples/demo.png)
 
-Load list in, circuit currents, breaker/wire picks from YOUR tables, and an SLD out. One tiny pure-Rust binary (465 KB, zero crates,
+Load list in, circuit currents, breaker/wire picks from YOUR tables, and an SLD out. One tiny pure-Rust binary (476 KB, zero crates,
 no downloads, works offline): JSON spec in, picture + JSON verdict out.
 Built for AI agents first — CLI, MCP server and agent skill included —
 and equally usable by a human in a terminal.
